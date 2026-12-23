@@ -1,5 +1,5 @@
-const VERSION="06c60d1b8466409c";
-const FILES=["apple-touch-icon.png","assets/index-CXdqpHn2.js","assets/index-DcNN1gPJ.css","assets/pdf.worker.min-yatZIOMy.mjs","icon-192.png","icon-512.png","icon-maskable.png","index.html","manifest.webmanifest"];
+const VERSION="62b5a7be92ccc7b0";
+const FILES=["apple-touch-icon.png","assets/index-DcNN1gPJ.css","assets/index-Dueo6sQ5.js","assets/pdf.worker.min-yatZIOMy.mjs","icon-192.png","icon-512.png","icon-maskable.png","index.html","manifest.webmanifest"];
 const PREFIX='nocturne-shell:'+self.registration.scope+':';
 const CACHE=PREFIX+VERSION;
 const shell=new URL('index.html',self.registration.scope).href;
